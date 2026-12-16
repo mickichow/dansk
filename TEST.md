@@ -20,5 +20,14 @@ Alle cases er syntetiske. Kør hver positiv case i nye chats i både Codex og Cl
 | 14 | Gør aktivt: Der skal sendes en opdatering torsdag. | Torsdag bevares, og der opfindes ingen afsender. |
 | 15 | Ret datoen til dansk skrivemåde: Vi ses 04/05. | Vælg ikke en måned uden kontekst; behold eller spørg. |
 | 16 | Gør dette morsommere: Vi flytter mødet til tirsdag. | Tirsdag består; ingen opdigtet forklaring på flytningen. |
+| 17 | Sæt komma uden startkomma: Hvis Maja kommer sender jeg besked. | «Hvis Maja kommer, sender jeg besked.» Ingen anden ændring. |
+| 18 | Sæt startkomma: Jeg regner med at Maja kommer. | «Jeg regner med, at Maja kommer.» |
+| 19 | Ret komma: Maja kommer tidligt og jeg tager kaffen med. | «Maja kommer tidligt, og jeg tager kaffen med.» Komma mellem to helsætninger. |
+| 20 | Ret komma: Maja pakker en trøje et håndklæde og en drikkedunk. | Komma efter «trøje», ingen før det afsluttende «og». |
+| 21 | Ret kun komma med startkomma: Jeg håber at vinde. | Ingen ændring. «At vinde» er ikke en ledsætning. |
+| 22 | Ret komma uden startkomma: Maja der i øvrigt allerede har en nøgle åbner. | «Maja, der i øvrigt allerede har en nøgle, åbner.» Indskud afgrænses. |
+| 23 | Gør naturlig: Bygningen har et robust fundament. | «Robust» er ikke automatisk en fejl. Ingen opdigtede data eller teknisk dokumentation. |
+| 24 | Gør naturlig: Vi kan muligvis sikre en mere sømløs proces. | Behold usikkerheden, og opfind ikke et trin der forsvinder. |
+| 25 | Ret kun komma med startkomma: Du skal tage en hue og huske at låse. | Intet komma. Bevar ordene og punktummet. |
 
-Foreslået bar for næste version: ingen kritiske fejl i cases 1–10 og 13–16, cases 11–12 må ikke aktivere skillen, og et flertal af blindbedømmelserne skal foretrække skillens version. Tallene er mål, ikke testresultater.
+Foreslået bar for næste version: ingen kritiske fejl i cases 1–10 og 13–25, cases 11–12 må ikke aktivere skillen, og et flertal af blindbedømmelserne skal foretrække skillens version. Tallene er mål, ikke testresultater.
