@@ -15,3 +15,5 @@ Disse mønstre er ledetråde til redigering, ikke beviser for hvem der har skrev
 | Datoer og tal der læses forskelligt | 04/05, 2.5 days, 1,400.00 kr. | Spørg først, hvis dato eller beløb er tvetydigt. Tilpas kun skrivemåden, når værdien er sikker, og lad citater og koder stå. |
 
 **Vælg efter kanal:** E-mails må gerne være høflige og have en hilsen; en sms må være knap; et beslutningsnotat må bruge overskrifter og fagbegreber. Gentagelser, punktlister, passiv, tankestreger og uformelle udtryk er ikke fejl i sig selv. Bevar dem, når de gør en opgave lettere, passer til afsenderen eller beskytter betydningen.
+
+Se også [AI-ord og vendinger](AI-ORD.md) og [dansk komma](KOMMA.md).
