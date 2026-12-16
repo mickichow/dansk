@@ -6,17 +6,19 @@
 <p align="center"><strong>Natural Danish. The same meaning.</strong><br>
 An Agent Skill for editing Danish prose in Codex and Claude.</p>
 
-[Try it](#try-it) · [Install](#install) · [På dansk](#på-dansk) · [Test cases](TEST.md) · [Credits](#credits)
+[Try it](#try-it) · [Install](#install) · [På dansk](#på-dansk) · [Test cases](TEST.md) · [Blind pilot](PILOT.md) · [Credits](#credits)
 
 ## Try it
-
-> **Før:** Jeg skriver for at høre, om det kunne være en mulighed at facilitere et møde efter nytår.
->
-> **Efter:** Har du tid til et møde efter nytår?
 
 > **Før:** Vi forventer, at løsningen kan reducere ventetiden, men har på nuværende tidspunkt ikke målt på effekten.
 >
 > **Efter:** Vi forventer, at løsningen kan forkorte ventetiden, men har endnu ikke målt effekten.
+
+**Korrektur, før → efter:** «Hvis Maja kommer sender jeg besked.» → «Hvis Maja kommer, sender jeg besked.»
+
+**Ingen ændring:** «Hej Naja. Har du tid til at åbne salen 10 minutter før på torsdag? Ellers finder jeg en anden.»
+
+Alle tre stammer fra den [blinde AI-pilot](PILOT.md). Den sidste tekst blev bevidst ikke omskrevet.
 
 Use it on an existing Danish email, post or short memo. It fixes phrases that sound translated or needlessly formal, while keeping dates, conditions, uncertainty and the writer's voice. It leaves good writing alone and respects Danish comma conventions. It doesn't translate, fact-check, detect AI authorship or send messages.
 
@@ -44,11 +46,14 @@ A first prompt: **Brug dansk til at gøre denne mail mere naturlig. Behold datoe
 | [SKILL.md](SKILL.md) | Selve redigeringsmetoden |
 | [MOENSTRE.md](MOENSTRE.md) | Typiske steder, hvor dansk tekst bliver stiv eller uklar |
 | [EKSEMPLER.md](EKSEMPLER.md) | Før og efter, også når teksten bør stå urørt |
+| [KORREKTUR.md](KORREKTUR.md) | Nutids-r, sammensatte ord og andre typiske faldgruber |
+| [MODTAGERE.md](MODTAGERE.md) | Det samme afslag til tre forskellige modtagere |
+| [PILOT.md](PILOT.md) | Alle tekster og svar fra den blinde AI-pilot |
 | [KOMMA.md](KOMMA.md) | Dansk komma, med og uden startkomma |
 | [AI-ORD.md](AI-ORD.md) | Danske ord og vendinger, der kan lyde AI-prægede i sammenhæng |
 | [TEST.md](TEST.md) | 28 fiktive testcases og en plan for blind sammenligning |
 
-**Status:** v0.3.0. Filformat og pakke er valideret. En blind sammenligning med original Humanizer og praktisk installation i begge apps er endnu ikke dokumenteret.
+**Status:** v0.3.1. Den første [blinde AI-pilot](PILOT.md) sammenligner dansk v0.3.0 med Humanizer og almindelig AI-redigering. Resultatet er foreløbigt. Menneskelig læsertest og praktisk installation i begge apps er ikke dokumenteret.
 
 ## Credits
 
