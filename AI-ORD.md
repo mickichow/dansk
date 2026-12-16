@@ -7,6 +7,7 @@ Det her er en **redaktionel observationsliste**, ikke en ordtælling, et AI-dete
 | værdiskabende, meningsfuld, virkningsfuld | Hvem får hvad ud af det? | «Klubben kan genbruge teksten i næste udsendelse», hvis det fremgår. |
 | afgørende, central, væsentlig, betydelig, markant | Er styrken dokumenteret eller afsenderens eget valg? | Bevar den, når den er rigtig. Ellers skriv det konkrete udfald. |
 | robust, effektiv, optimeret, skalerbar | Hvilken egenskab kan modtageren se? | «Tåler at forbindelsen afbrydes», hvis netop det er vist. |
+| bemærkelsesværdig, bemærkelsesværdigt | Er det ros, en målbar ændring eller noget, der virker påfaldende? | Se eksemplerne nedenfor. |
 | innovativ, banebrydende, revolutionerende, unik | Hvad er nyt i praksis? | Nævn ændringen uden automatisk at kalde den den første. |
 | helhedsorienteret, holistisk, tværgående, dynamisk | Hvilke dele eller mennesker er faktisk med? | Navngiv de relevante dele, hvis kilden gør det muligt. |
 | skræddersyet, målrettet, personaliseret | Hvad tilpasses, til hvem og hvordan? | «Forslaget bygger på klubbens egne svar», hvis det er sandt. |
@@ -21,3 +22,11 @@ Det her er en **redaktionel observationsliste**, ikke en ordtælling, et AI-dete
 | jeg rækker ud, det resonerer med mig, er du komfortabel med | Er det en direkte oversættelse eller et naturligt valg her? | «Jeg skriver», «det kan jeg genkende» eller «er du indforstået med», alt efter betydningen. |
 
 Læs sætningen igen efter rettelsen. Er den blevet mere præcis, eller har du bare gemt en god fagterm bag et upræcist synonym? Opfind aldrig et konkret tal eller en forklaring for at få en lettere sætning.
+
+## Særligt eksempel: bemærkelsesværdig
+
+På dansk beskriver *bemærkelsesværdig* noget, der fortjener opmærksomhed eller skiller sig ud. Det er ikke nødvendigvis ros og betyder ikke altid *underlig*, men især «det er bemærkelsesværdigt, at …» kan lyde som en undren eller kritik. Skriv ikke *bemærkelsesværdig* som automatisk erstatning for engelsk *remarkable* eller som pynt i en dansk tekst. Se [Den Danske Ordbog](https://www.ordnet.dk/ddo/ordbog/I/bem%C3%A6rkelsesv%C3%A6rdig?def_id=21006099&entry_id=11004051).
+
+- **Ros:** «Hun gjorde et bemærkelsesværdigt stykke arbejde» → «Hun gjorde et imponerende stykke arbejde», hvis afsenderen mener det som ros. Tilføj ikke ros, hvis originalen bare konstaterer en forskel.
+- **Tal:** «Vi så en bemærkelsesværdig stigning fra 40 til 55» → «Tallet steg fra 40 til 55». Bevar kontrast eller vurdering, hvis den er vigtig i originalen.
+- **Undren:** «Det er bemærkelsesværdigt, at ingen svarede» → «Det er påfaldende, at ingen svarede», hvis afsenderen signalerer undren. «Underligt» passer kun, hvis det er den tone, afsenderen vil have.
