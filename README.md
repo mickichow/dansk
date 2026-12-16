@@ -39,7 +39,7 @@ A first prompt: **Brug dansk til at gøre denne mail mere naturlig. Behold datoe
 
 ## På dansk
 
-**dansk er en redaktør, ikke en oversætter.** Den gør din danske tekst lettere at læse uden at ændre, hvad du mener. En mail til kommunen må gerne være formel. En besked til en frivillig må gerne lyde, som når du skriver til en frivillig.
+**dansk er en redaktør, ikke en oversætter.** Den gør din danske tekst lettere at læse uden at ændre, hvad du mener. Når du beder om kun komma, er det kun kommaerne, der ændrer sig. Og hvis teksten allerede passer til modtageren, får du den tilbage, som den er.
 
 | Fil | Hvad den bruges til |
 | --- | --- |
@@ -47,13 +47,13 @@ A first prompt: **Brug dansk til at gøre denne mail mere naturlig. Behold datoe
 | [MOENSTRE.md](MOENSTRE.md) | Typiske steder, hvor dansk tekst bliver stiv eller uklar |
 | [EKSEMPLER.md](EKSEMPLER.md) | Før og efter, også når teksten bør stå urørt |
 | [KORREKTUR.md](KORREKTUR.md) | Nutids-r, sammensatte ord og andre typiske faldgruber |
-| [MODTAGERE.md](MODTAGERE.md) | Det samme afslag til tre forskellige modtagere |
+| [MODTAGERE.md](MODTAGERE.md) | Samme afslag i tre toner, og eksempler på »jo«, »vist«, »nok«, »vel« og »lige« |
 | [PILOT.md](PILOT.md) | Alle tekster og svar fra den blinde AI-pilot |
 | [KOMMA.md](KOMMA.md) | Dansk komma, med og uden startkomma |
 | [AI-ORD.md](AI-ORD.md) | Danske ord og vendinger, der kan lyde AI-prægede i sammenhæng |
 | [TEST.md](TEST.md) | 28 fiktive testcases og en plan for blind sammenligning |
 
-**Status:** v0.3.1. Den første [blinde AI-pilot](PILOT.md) sammenligner dansk v0.3.0 med Humanizer og almindelig AI-redigering. Resultatet er foreløbigt. Menneskelig læsertest og praktisk installation i begge apps er ikke dokumenteret.
+**Status:** Denne gren er en v0.4.0-testkandidat. Den stabile version på `main` er v0.3.1. Den første [blinde AI-pilot](PILOT.md) sammenligner dansk v0.3.0 med Humanizer og almindelig AI-redigering. Resultatet er foreløbigt. Menneskelig læsertest og praktisk installation i begge apps er ikke dokumenteret.
 
 ## Credits
 
