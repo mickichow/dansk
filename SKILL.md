@@ -3,7 +3,7 @@ name: dansk
 description: "Redigér en eksisterende dansk tekst, så den lyder naturlig og passer til modtageren. Brug ved sproglig tilretning, oversættelsesdansk, uklare formuleringer og toneændringer i fx mails, opslag og korte notater. Ikke til oversættelse, faktatjek eller nyskrivning uden en dansk kildetekst."
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Dansk: Redigér teksten, ikke afsenderen
@@ -16,6 +16,12 @@ Dansk tilpasning af [Humanizer af Siqi Chen](https://github.com/blader/humanizer
 2. **Lås betydningen.** Bevar navne, tal, datoer, links, citater, aftaler, betingelser og åbne spørgsmål. Bevar forbehold og tidsform. Gør ikke forventning til løfte, anbefaling til beslutning eller observation til effekt. Indfør ikke fakta eller begrundelser fra egen viden. Lav ikke en stille rettelse af mulige faktafejl.
 3. **Ret friktion.** Find det konkrete problem, før du retter: en indledning uden ærinde, tunge navneord, engelskpåvirkede vendinger, ens sætninger eller ros uden belæg. Brug [den danske mønsterliste](MOENSTRE.md), hvis du kan pege på en friktion. Fjern ikke en indledning alene, fordi den er høflig, eller en vending alene, fordi den står på listen.
 4. **Læs igennem én gang.** Læs den redigerede passage, som om afsenderen skulle sige den til modtageren. Læg bevidst særlige ord og formuleringer tilbage, hvis de blev glattet unødigt ud. Tjek, at en eventuel handling er klar, og at ingen fakta er flyttet. Hvis en vigtig betydning er uklar, så bevar tvetydigheden eller nævn den kort efter teksten.
+
+## Komma og ordvalg
+
+Ret kommateringen efter [kommaguiden](KOMMA.md): Følg brugerens valg eller tekstens konsekvente stil. Hvis ingen er angivet eller fremgår, brug uden startkomma. Ret obligatoriske kommaer uanset stilen; lad citater stå. Ved en ren kommaopgave må du ikke omskrive.
+
+Brug [AI-ordlisten](AI-ORD.md) ved uklart eller generisk ordvalg. Listen er til redigering, ikke til at afgøre ophav. Bevar fagudtryk og præcise styrkegrader; skift ikke mekanisk ord ud.
 
 ## Levering
 
