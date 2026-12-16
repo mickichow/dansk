@@ -25,4 +25,4 @@ Startkomma er det komma foran en ledsætning, som man normalt selv vælger til e
 - **Mellem sideordnede ledsætninger, når reglen kræver det:** Hun øver sig fordi hun skal optræde, og fordi hun har lyst. Med startkomma sættes der også komma før det første `fordi`. Se § 49 for grænsetilfælde.
 - **Ingen automatisk regel om `at`, `som` eller `der`:** I «Husk at låse døren» indleder `at` en navnemåde, ikke en ledsætning. Der skal ikke komma ind.
 
-Ved tvivl om hvor et startkomma skal stå, se [§ 50](https://ro.dsn.dk/?paragraf=50&type=rulesearch). Gør ikke en ren kommaopgave til en omskrivning.
+Ved tvivl om hvor et startkomma skal stå, se [§ 50](https://ro.dsn.dk/?paragraf=50&type=rulesearch). Ved **kun komma** må du kun tilføje, fjerne eller flytte kommaer som tegnsætning. Lad andre tegn, mellemrum, linjeskift og formatering stå. Rør ikke komma inde i fx citater, links, koder eller decimaltal.
