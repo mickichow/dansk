@@ -1,2 +1,53 @@
-# dansk
-A Danish editing skill for AI agents. Clear, natural Danish without changing what the author means.
+<p align="center">
+  <img src="assets/logo.svg" alt="dansk" width="440">
+</p>
+
+<h1 align="center">dansk</h1>
+<p align="center"><strong>Natural Danish. The same meaning.</strong><br>
+An Agent Skill for editing Danish prose in Codex and Claude.</p>
+
+[Try it](#try-it) · [Install](#install) · [På dansk](#på-dansk) · [Test cases](TEST.md) · [Credits](#credits)
+
+## Try it
+
+> **Før:** Jeg skriver for at høre, om det kunne være en mulighed at facilitere et møde efter nytår.
+>
+> **Efter:** Har du tid til et møde efter nytår?
+
+> **Før:** Vi forventer, at løsningen kan reducere ventetiden, men har på nuværende tidspunkt ikke målt på effekten.
+>
+> **Efter:** Vi forventer kortere ventetid, men har endnu ikke målt effekten.
+
+Use it on an existing Danish email, post or short memo. It fixes phrases that sound translated or needlessly formal, while keeping dates, conditions, uncertainty and the writer's voice. It leaves good writing alone. It doesn't translate, fact-check, detect AI authorship or send messages.
+
+## Install
+
+**Codex:** Place the repository contents in `~/.agents/skills/dansk/`, with `SKILL.md` at that folder's root. For a project-only install, use `.agents/skills/dansk/` in that project. In Codex, invoke `$dansk`. See the [OpenAI guide](https://learn.chatgpt.com/docs/build-skills).
+
+**Claude:** Package the folder as a ZIP with `dansk/SKILL.md` inside. Upload it under **Plugins → Add → Upload plugin**, or **Customize → Skills → Create skill → Upload a skill** on the older interface. See the [Claude guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+For a clean local copy or ZIP, from a directory without an existing `dansk` folder:
+
+```sh
+git clone https://github.com/mickichow/dansk.git dansk
+git -C dansk archive --format=zip --prefix=dansk/ -o ../dansk.zip HEAD
+```
+
+A first prompt: **Brug dansk til at gøre denne mail mere naturlig. Behold datoen og forbeholdet.**
+
+## På dansk
+
+**dansk er en redaktør, ikke en oversætter.** Den gør din danske tekst lettere at læse uden at ændre, hvad du mener. En mail til kommunen må gerne være formel. En besked til en frivillig må gerne lyde, som når du skriver til en frivillig.
+
+| Fil | Hvad den bruges til |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Selve redigeringsmetoden |
+| [MOENSTRE.md](MOENSTRE.md) | Typiske steder, hvor dansk tekst bliver stiv eller uklar |
+| [EKSEMPLER.md](EKSEMPLER.md) | Før og efter, også når teksten bør stå urørt |
+| [TEST.md](TEST.md) | 16 fiktive testcases og en plan for blind sammenligning |
+
+**Status:** v0.2.0. Filformat og pakke er valideret. En blind sammenligning med original Humanizer og praktisk installation i begge apps er endnu ikke dokumenteret.
+
+## Credits
+
+Maintained by [Micki Chow](https://github.com/mickichow). Danish adaptation of [Humanizer](https://github.com/blader/humanizer) by Siqi Chen. See [UPSTREAM.md](UPSTREAM.md) for what was adapted and the exact source revision, and [LICENSE](LICENSE) for the original MIT notice. This is an independent project.
