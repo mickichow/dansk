@@ -18,7 +18,7 @@ An Agent Skill for editing Danish prose in Codex and Claude.</p>
 >
 > **Efter:** Vi forventer kortere ventetid, men har endnu ikke målt effekten.
 
-Use it on an existing Danish email, post or short memo. It fixes phrases that sound translated or needlessly formal, while keeping dates, conditions, uncertainty and the writer's voice. It leaves good writing alone. It doesn't translate, fact-check, detect AI authorship or send messages.
+Use it on an existing Danish email, post or short memo. It fixes phrases that sound translated or needlessly formal, while keeping dates, conditions, uncertainty and the writer's voice. It leaves good writing alone and respects Danish comma conventions. It doesn't translate, fact-check, detect AI authorship or send messages.
 
 ## Install
 
@@ -44,9 +44,11 @@ A first prompt: **Brug dansk til at gøre denne mail mere naturlig. Behold datoe
 | [SKILL.md](SKILL.md) | Selve redigeringsmetoden |
 | [MOENSTRE.md](MOENSTRE.md) | Typiske steder, hvor dansk tekst bliver stiv eller uklar |
 | [EKSEMPLER.md](EKSEMPLER.md) | Før og efter, også når teksten bør stå urørt |
-| [TEST.md](TEST.md) | 16 fiktive testcases og en plan for blind sammenligning |
+| [KOMMA.md](KOMMA.md) | Dansk komma, med og uden startkomma |
+| [AI-ORD.md](AI-ORD.md) | Danske ord og vendinger, der kan lyde AI-prægede i sammenhæng |
+| [TEST.md](TEST.md) | 25 fiktive testcases og en plan for blind sammenligning |
 
-**Status:** v0.2.0. Filformat og pakke er valideret. En blind sammenligning med original Humanizer og praktisk installation i begge apps er endnu ikke dokumenteret.
+**Status:** v0.3.0. Filformat og pakke er valideret. En blind sammenligning med original Humanizer og praktisk installation i begge apps er endnu ikke dokumenteret.
 
 ## Credits
 
